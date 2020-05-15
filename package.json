@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Flatlogic One Lite - Bootstrap 4 Admin Dashboard",
   "scripts": {
-    "build": "gulp build",
+    "build": "node init && gulp build",
     "watch": "gulp watch"
   },
   "dependencies": {
